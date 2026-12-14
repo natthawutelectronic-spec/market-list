@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6b3a">
+<title>จดของไปตลาด</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch.png">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header>
+<h1>จดของไปตลาด</h1>
+<button id="size">ก ใหญ่ขึ้น</button><button id="config">ตั้งค่า</button>
+<input id="search" type="search" placeholder="ค้นหาชื่อสินค้าหรือร้าน" aria-label="ค้นหา">
+</header>
+<div id="warning" role="alert"></div>
+<nav aria-label="หมวดสินค้า"></nav>
+<main></main>
+<aside><h2>ตะกร้า</h2><div id="side"></div><button class="primary print">ปริ้นรายการ</button></aside>
+<footer><button id="cart">ตะกร้า (0)</button><button class="primary print">ปริ้นรายการ</button></footer>
+<dialog><section></section></dialog>
+<div id="pages"></div>
+</body>
+</html>
